@@ -16750,7 +16750,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-10",
+      "deadline": "2026-12-11",
       "postedDate": "2026-11-24",
       "url": "https://careers.un.org/jobSearchDescription/288458?language=en",
       "tags": [
@@ -20129,7 +20129,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-10-31",
+      "postedDate": "2026-11-29",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Division-of-Financial-Services/1371236357/",
       "tags": [
         "programme"
