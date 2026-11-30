@@ -16324,7 +16324,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-06",
+      "deadline": "2026-12-07",
       "postedDate": "2026-11-23",
       "url": "https://careers.un.org/jobSearchDescription/288203?language=en",
       "tags": [
@@ -17025,7 +17025,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-11-30",
+      "deadline": "2026-12-01",
       "postedDate": "2026-11-23",
       "url": "https://careers.un.org/jobSearchDescription/288591?language=en",
       "tags": [
@@ -17283,7 +17283,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Economics & Development",
       "location": "BANGKOK",
       "continent": "Asia",
-      "deadline": "2026-12-06",
+      "deadline": "2026-12-07",
       "postedDate": "2026-11-23",
       "url": "https://careers.un.org/jobSearchDescription/288808?language=en",
       "tags": [
@@ -17616,6 +17616,32 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong organization, writing, coordination, and research skills.",
         "Interest in project/programme management and UN operational workflows.",
         "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "289153",
+      "title": "Intern | CPCD Office of the Director | Digital Business Analysis, User Experience and Interface Design",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Tech & Digital",
+      "location": "NEW YORK",
+      "continent": "North America",
+      "deadline": "2026-12-13",
+      "postedDate": "2026-11-30",
+      "url": "https://careers.un.org/jobSearchDescription/289153?language=en",
+      "tags": [
+        "digital"
+      ],
+      "summary": "Technical or digital role supporting software, ICT, digital transformation, AI, GIS, or technology-enabled workflows. Source: UN Careers. Location: NEW YORK. Title signal: Intern | CPCD Office of the Director | Digital Business Analysis, User Experience and Interface Design.",
+      "responsibilities": [
+        "Support digital tools, systems, prototypes, or technical documentation.",
+        "Assist with requirements gathering, testing, implementation support, or workflow mapping.",
+        "Contribute to technology-enabled analysis, automation, or knowledge products."
+      ],
+      "requirements": [
+        "Technical background in computer science, information systems, GIS, digital innovation, or related field.",
+        "Relevant software, web, database, GIS, or ICT skills.",
+        "Ability to explain technical work clearly to non-technical stakeholders."
       ]
     },
     {
@@ -19787,6 +19813,33 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "UNDP-38342",
+      "title": "Communications Intern (Nationals only)",
+      "organization": "UNDP",
+      "source": "UNDP",
+      "category": "Communications & Advocacy",
+      "location": "Ulan Bator, Mongolia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-13",
+      "postedDate": "2026-06-29",
+      "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38342",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UNDP. Location: Ulan Bator, Mongolia. Title signal: Communications Intern (Nationals only).",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
       "id": "UNESCO-1331682557",
       "title": "INTERNSHIP: All Sectors/Bureaus",
       "organization": "UNESCO",
@@ -20054,7 +20107,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-11-01",
+      "postedDate": "2026-11-30",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Office-of-the-Director-General/1348534057/",
       "tags": [
         "programme"
@@ -20080,7 +20133,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-11-01",
+      "postedDate": "2026-11-30",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Priority-Africa-and-External-Relations/1348535957/",
       "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNESCO. Location: Multiple, Multiple. Title signal: INTERNSHIP: Priority Africa and External Relations.",
       "responsibilities": [
@@ -20103,7 +20156,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-11-01",
+      "postedDate": "2026-11-30",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Sciences/1348537457/",
       "tags": [
         "programme"
