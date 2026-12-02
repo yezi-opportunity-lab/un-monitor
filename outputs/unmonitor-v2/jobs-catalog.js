@@ -12126,7 +12126,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-01",
       "url": "https://careers.un.org/jobSearchDescription/285818?language=en",
       "tags": [
@@ -12153,7 +12153,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-01",
       "url": "https://careers.un.org/jobSearchDescription/285819?language=en",
       "tags": [
@@ -12259,7 +12259,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-09",
       "url": "https://careers.un.org/jobSearchDescription/285875?language=en",
       "tags": [
@@ -15612,8 +15612,8 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "VIENNA",
       "continent": "Europe",
-      "deadline": "2026-11-30",
-      "postedDate": "2026-11-20",
+      "deadline": "2026-12-07",
+      "postedDate": "2026-11-26",
       "url": "https://careers.un.org/jobSearchDescription/287756?language=en",
       "tags": [
         "programme"
@@ -15983,7 +15983,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "NAIROBI",
       "continent": "Africa",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-24",
       "url": "https://careers.un.org/jobSearchDescription/287938?language=en",
       "tags": [
@@ -16061,7 +16061,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "GENEVA",
       "continent": "Europe",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-16",
       "url": "https://careers.un.org/jobSearchDescription/288035?language=en",
       "tags": [
@@ -16196,7 +16196,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "SKOPJE",
       "continent": "Remote / Global",
-      "deadline": "2026-12-02",
+      "deadline": "2026-12-12",
       "postedDate": "2026-11-11",
       "url": "https://careers.un.org/jobSearchDescription/288156?language=en",
       "tags": [
@@ -16222,7 +16222,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Data & Analytics",
       "location": "GENEVA",
       "continent": "Europe",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-16",
       "url": "https://careers.un.org/jobSearchDescription/288158?language=en",
       "tags": [
@@ -16329,7 +16329,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Economics & Development",
       "location": "GENEVA",
       "continent": "Europe",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-16",
       "url": "https://careers.un.org/jobSearchDescription/288187?language=en",
       "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UN Careers. Location: GENEVA. Title signal: Intern-Economic Affairs.",
@@ -16352,7 +16352,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "VIENNA",
       "continent": "Europe",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-17",
       "url": "https://careers.un.org/jobSearchDescription/288198?language=en",
       "tags": [
@@ -16432,7 +16432,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "SKOPJE",
       "continent": "Remote / Global",
-      "deadline": "2026-12-03",
+      "deadline": "2026-12-13",
       "postedDate": "2026-11-12",
       "url": "https://careers.un.org/jobSearchDescription/288254?language=en",
       "tags": [
@@ -16618,7 +16618,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "VIENNA",
       "continent": "Europe",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-16",
       "url": "https://careers.un.org/jobSearchDescription/288295?language=en",
       "tags": [
@@ -16672,7 +16672,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "SANTIAGO",
       "continent": "South America",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-17",
       "url": "https://careers.un.org/jobSearchDescription/288306?language=en",
       "tags": [
@@ -16699,7 +16699,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "BEIJING",
       "continent": "Asia",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-12",
       "url": "https://careers.un.org/jobSearchDescription/288319?language=en",
       "tags": [
@@ -16905,7 +16905,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Economics & Development",
       "location": "GENEVA",
       "continent": "Europe",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-16",
       "url": "https://careers.un.org/jobSearchDescription/288499?language=en",
       "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UN Careers. Location: GENEVA. Title signal: Economic Affairs Intern.",
@@ -16928,7 +16928,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Economics & Development",
       "location": "ADDIS ABABA",
       "continent": "Africa",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-17",
       "url": "https://careers.un.org/jobSearchDescription/288503?language=en",
       "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UN Careers. Location: ADDIS ABABA. Title signal: Economic Affairs Intern.",
@@ -16977,7 +16977,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Data & Analytics",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-23",
       "url": "https://careers.un.org/jobSearchDescription/288522?language=en",
       "tags": [
@@ -17052,7 +17052,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "VIENNA",
       "continent": "Europe",
-      "deadline": "2026-12-07",
+      "deadline": "2026-12-13",
       "postedDate": "2026-11-23",
       "url": "https://careers.un.org/jobSearchDescription/288580?language=en",
       "tags": [
@@ -17079,7 +17079,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-01",
+      "deadline": "2026-12-02",
       "postedDate": "2026-11-23",
       "url": "https://careers.un.org/jobSearchDescription/288591?language=en",
       "tags": [
@@ -17595,6 +17595,29 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "288957",
+      "title": "Environment and Political Affairs Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Climate & Environment",
+      "location": "GENEVA",
+      "continent": "Europe",
+      "deadline": "2026-12-16",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/288957?language=en",
+      "summary": "Environment or climate role supporting research, data, reporting, and policy work on sustainability topics. Source: UN Careers. Location: GENEVA. Title signal: Environment and Political Affairs Intern.",
+      "responsibilities": [
+        "Support research on climate, environment, energy, chemicals, waste, or green economy topics.",
+        "Prepare evidence products, summaries, tables, or presentations.",
+        "Assist with programme documentation and stakeholder materials."
+      ],
+      "requirements": [
+        "Background or strong interest in environment, climate, energy, sustainability, or development.",
+        "Research, writing, and data-handling skills.",
+        "Ability to connect technical topics with policy or programme needs."
+      ]
+    },
+    {
       "id": "288960",
       "title": "Intern",
       "organization": "UN Careers",
@@ -17647,6 +17670,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "289016",
+      "title": "Strategic Analysis Intern (Counter Terrorism)",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "VIENNA",
+      "continent": "Europe",
+      "deadline": "2026-12-10",
+      "postedDate": "2026-12-01",
+      "url": "https://careers.un.org/jobSearchDescription/289016?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: VIENNA. Title signal: Strategic Analysis Intern (Counter Terrorism).",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
       "id": "289023",
       "title": "Space4Youth Intern",
       "organization": "UN Careers",
@@ -17670,6 +17719,58 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong organization, writing, coordination, and research skills.",
         "Interest in project/programme management and UN operational workflows.",
         "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "289074",
+      "title": "Information Management Intern: UX Design",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Data & Analytics",
+      "location": "BANGKOK",
+      "continent": "Asia",
+      "deadline": "2026-12-18",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289074?language=en",
+      "tags": [
+        "data"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: UN Careers. Location: BANGKOK. Title signal: Information Management Intern: UX Design.",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
+      ]
+    },
+    {
+      "id": "289085",
+      "title": "Information Management Intern: Data and Artificial intelligence (AI)",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Data & Analytics",
+      "location": "BANGKOK",
+      "continent": "Asia",
+      "deadline": "2026-12-18",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289085?language=en",
+      "tags": [
+        "data"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: UN Careers. Location: BANGKOK. Title signal: Information Management Intern: Data and Artificial intelligence (AI).",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
       ]
     },
     {
@@ -17725,6 +17826,60 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "289194",
+      "title": "UNEP Finance Initiative (UNEP FI) Data & Digital Internship",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Data & Analytics",
+      "location": "GENEVA",
+      "continent": "Europe",
+      "deadline": "2026-12-16",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289194?language=en",
+      "tags": [
+        "data",
+        "digital",
+        "finance"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: UN Careers. Location: GENEVA. Title signal: UNEP Finance Initiative (UNEP FI) Data & Digital Internship.",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
+      ]
+    },
+    {
+      "id": "289230",
+      "title": "Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "GENEVA",
+      "continent": "Europe",
+      "deadline": "2026-12-15",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289230?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: GENEVA. Title signal: Intern.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
       "id": "289267",
       "title": "Economic Affairs Intern",
       "organization": "UN Careers",
@@ -17772,6 +17927,59 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong writing, editing, storytelling, and communication skills.",
         "Experience or interest in social media, campaigns, multimedia, or public information.",
         "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
+      "id": "289380",
+      "title": "INTERN - Public Information (Website and Digital Communications)",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Tech & Digital",
+      "location": "VIENNA",
+      "continent": "Europe",
+      "deadline": "2026-12-13",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289380?language=en",
+      "tags": [
+        "communications",
+        "digital"
+      ],
+      "summary": "Technical or digital role supporting software, ICT, digital transformation, AI, GIS, or technology-enabled workflows. Source: UN Careers. Location: VIENNA. Title signal: INTERN - Public Information (Website and Digital Communications).",
+      "responsibilities": [
+        "Support digital tools, systems, prototypes, or technical documentation.",
+        "Assist with requirements gathering, testing, implementation support, or workflow mapping.",
+        "Contribute to technology-enabled analysis, automation, or knowledge products."
+      ],
+      "requirements": [
+        "Technical background in computer science, information systems, GIS, digital innovation, or related field.",
+        "Relevant software, web, database, GIS, or ICT skills.",
+        "Ability to explain technical work clearly to non-technical stakeholders."
+      ]
+    },
+    {
+      "id": "289387",
+      "title": "INTERN - Space4Youth",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "VIENNA",
+      "continent": "Europe",
+      "deadline": "2026-12-13",
+      "postedDate": "2026-11-30",
+      "url": "https://careers.un.org/jobSearchDescription/289387?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: VIENNA. Title signal: INTERN - Space4Youth.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
       ]
     },
     {
@@ -17825,6 +18033,108 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
         "Comfort with data cleaning, structured analysis, and documentation.",
         "Ability to translate data into clear written or visual outputs."
+      ]
+    },
+    {
+      "id": "289463",
+      "title": "Advocacy & Communication Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Communications & Advocacy",
+      "location": "CAIRO",
+      "continent": "Africa",
+      "deadline": "2027-01-01",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289463?language=en",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: CAIRO. Title signal: Advocacy & Communication Intern.",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
+      "id": "289478",
+      "title": "2027 Regional DRR Platform coordination support Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "CAIRO",
+      "continent": "Africa",
+      "deadline": "2027-01-01",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289478?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: CAIRO. Title signal: 2027 Regional DRR Platform coordination support Intern.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "289481",
+      "title": "Partnerships Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Partnerships",
+      "location": "CAIRO",
+      "continent": "Africa",
+      "deadline": "2027-01-01",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289481?language=en",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UN Careers. Location: CAIRO. Title signal: Partnerships Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "289489",
+      "title": "DRR Strategy & DRR Platform Analysis Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "CAIRO",
+      "continent": "Africa",
+      "deadline": "2026-12-14",
+      "postedDate": "2026-12-02",
+      "url": "https://careers.un.org/jobSearchDescription/289489?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: CAIRO. Title signal: DRR Strategy & DRR Platform Analysis Intern.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
       ]
     },
     {
@@ -24317,6 +24627,87 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong organization, writing, coordination, and research skills.",
         "Interest in project/programme management and UN operational workflows.",
         "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "UNIDO-1378495655",
+      "title": "Finance Assistant",
+      "organization": "UNIDO",
+      "source": "UNIDO",
+      "category": "Economics & Development",
+      "location": "Vienna, Austria",
+      "continent": "Europe",
+      "deadline": "2027-01-04",
+      "postedDate": "2026-06-29",
+      "url": "https://careers.unido.org/job/Vienna-Finance-Assistant/1378495655/",
+      "tags": [
+        "finance"
+      ],
+      "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UNIDO. Location: Vienna, Austria. Title signal: Finance Assistant.",
+      "responsibilities": [
+        "Support policy research, background notes, and evidence synthesis.",
+        "Analyze programme, economic, budget, or development information for team outputs.",
+        "Prepare short written products such as briefs, talking points, tables, and presentations.",
+        "Confirm internship eligibility on the official vacancy page."
+      ],
+      "requirements": [
+        "Background in economics, public policy, development, social sciences, or a related field.",
+        "Strong research, writing, Excel, and analytical skills.",
+        "Interest in UN development priorities and sustainable development issues."
+      ]
+    },
+    {
+      "id": "UNIDO-1378834755",
+      "title": "Associate Finance Expert",
+      "organization": "UNIDO",
+      "source": "UNIDO",
+      "category": "Economics & Development",
+      "location": "Vienna, Austria",
+      "continent": "Europe",
+      "deadline": "2027-01-04",
+      "postedDate": "2026-06-29",
+      "url": "https://careers.unido.org/job/Vienna-Associate-Finance-Expert/1378834755/",
+      "tags": [
+        "finance"
+      ],
+      "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UNIDO. Location: Vienna, Austria. Title signal: Associate Finance Expert.",
+      "responsibilities": [
+        "Support policy research, background notes, and evidence synthesis.",
+        "Analyze programme, economic, budget, or development information for team outputs.",
+        "Prepare short written products such as briefs, talking points, tables, and presentations.",
+        "Confirm internship eligibility on the official vacancy page."
+      ],
+      "requirements": [
+        "Background in economics, public policy, development, social sciences, or a related field.",
+        "Strong research, writing, Excel, and analytical skills.",
+        "Interest in UN development priorities and sustainable development issues."
+      ]
+    },
+    {
+      "id": "UNIDO-1379233855",
+      "title": "Finance Expert",
+      "organization": "UNIDO",
+      "source": "UNIDO",
+      "category": "Economics & Development",
+      "location": "Vienna, Austria",
+      "continent": "Europe",
+      "deadline": "2026-12-29",
+      "postedDate": "2026-06-29",
+      "url": "https://careers.unido.org/job/Vienna-Finance-Expert/1379233855/",
+      "tags": [
+        "finance"
+      ],
+      "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UNIDO. Location: Vienna, Austria. Title signal: Finance Expert.",
+      "responsibilities": [
+        "Support policy research, background notes, and evidence synthesis.",
+        "Analyze programme, economic, budget, or development information for team outputs.",
+        "Prepare short written products such as briefs, talking points, tables, and presentations.",
+        "Confirm internship eligibility on the official vacancy page."
+      ],
+      "requirements": [
+        "Background in economics, public policy, development, social sciences, or a related field.",
+        "Strong research, writing, Excel, and analytical skills.",
+        "Interest in UN development priorities and sustainable development issues."
       ]
     },
     {
