@@ -26187,7 +26187,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Rome, Italy",
       "continent": "Europe",
       "deadline": "2026-12-07",
-      "postedDate": "2026-11-24",
+      "postedDate": "2026-11-23",
       "url": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings/jobs?workerSubType=59387fe40123101e856f1834e09b0002",
       "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: WFP. Location: Rome, Italy. Title signal: Internship - Partnerships Team, WFP London Global Office, UK.",
       "responsibilities": [
