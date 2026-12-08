@@ -16830,7 +16830,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Programme & Project",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-11",
+      "deadline": "2026-12-31",
       "postedDate": "2026-11-24",
       "url": "https://careers.un.org/jobSearchDescription/288458?language=en",
       "tags": [
@@ -17566,6 +17566,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "288900",
+      "title": "Political Affairs Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "KATHMANDU",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-14",
+      "postedDate": "2026-12-08",
+      "url": "https://careers.un.org/jobSearchDescription/288900?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: KATHMANDU. Title signal: Political Affairs Intern.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
       "id": "288910",
       "title": "Data, Monitoring and Reporting Intern",
       "organization": "UN Careers",
@@ -18191,6 +18217,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "289445",
+      "title": "INTERN - HUMAN RIGHTS",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Legal & Human Rights",
+      "location": "VIENNA",
+      "continent": "Europe",
+      "deadline": "2026-12-20",
+      "postedDate": "2026-12-07",
+      "url": "https://careers.un.org/jobSearchDescription/289445?language=en",
+      "tags": [
+        "legal"
+      ],
+      "summary": "Legal, governance, or human-rights role focused on research, analysis, documentation, and support to legal/policy teams. Source: UN Careers. Location: VIENNA. Title signal: INTERN - HUMAN RIGHTS.",
+      "responsibilities": [
+        "Conduct legal, governance, or human-rights desk research.",
+        "Summarize documents, cases, policies, or country developments.",
+        "Support reports, briefings, meeting preparation, or documentation workflows."
+      ],
+      "requirements": [
+        "Background in law, international relations, human rights, governance, or related field.",
+        "Strong legal/policy research and concise writing skills.",
+        "Attention to detail and ability to handle sensitive material."
+      ]
+    },
+    {
       "id": "289455",
       "title": "Arise Private Sector Alliance and Partnerships Intern",
       "organization": "UN Careers",
@@ -18264,6 +18316,33 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong organization, writing, coordination, and research skills.",
         "Interest in project/programme management and UN operational workflows.",
         "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "289480",
+      "title": "Human Rights Intern: Communications and Media Relations",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Communications & Advocacy",
+      "location": "VIENNA",
+      "continent": "Europe",
+      "deadline": "2026-12-20",
+      "postedDate": "2026-12-07",
+      "url": "https://careers.un.org/jobSearchDescription/289480?language=en",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: VIENNA. Title signal: Human Rights Intern: Communications and Media Relations.",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
       ]
     },
     {
@@ -18572,6 +18651,32 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong writing, editing, storytelling, and communication skills.",
         "Experience or interest in social media, campaigns, multimedia, or public information.",
         "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
+      "id": "289969",
+      "title": "Intern - Common Administrative Platform",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Admin, Finance & HR",
+      "location": "NEW YORK",
+      "continent": "North America",
+      "deadline": "2026-12-21",
+      "postedDate": "2026-12-07",
+      "url": "https://careers.un.org/jobSearchDescription/289969?language=en",
+      "tags": [
+        "finance"
+      ],
+      "summary": "Operations role supporting administration, finance, HR, risk, compliance, audit, procurement, or office workflows. Source: UN Careers. Location: NEW YORK. Title signal: Intern - Common Administrative Platform.",
+      "responsibilities": [
+        "Support documentation, tracking, and daily operational workflows.",
+        "Assist with finance, HR, administration, risk, compliance, audit, or procurement tasks.",
+        "Prepare records, tables, notes, and process follow-up material."
+      ],
+      "requirements": [
+        "Organization, attention to detail, Excel, and documentation skills.",
+        "Interest in operations, finance, HR, compliance, administration, or procurement.",
+        "Ability to work carefully with procedures and records."
       ]
     },
     {
@@ -20797,6 +20902,59 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "UNDP-38488",
+      "title": "International Intern-YEES Project Performance Review & Strategic Positioning",
+      "organization": "UNDP",
+      "source": "UNDP",
+      "category": "Programme & Project",
+      "location": "Dili, Timor-Leste",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-21",
+      "postedDate": "2026-06-29",
+      "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38488",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UNDP. Location: Dili, Timor-Leste. Title signal: International Intern-YEES Project Performance Review & Strategic Positioning.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "UNDP-38494",
+      "title": "Programme Research and Partnership Intern",
+      "organization": "UNDP",
+      "source": "UNDP",
+      "category": "Partnerships",
+      "location": "Teheran, Iran, Islamic Republic of",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-15",
+      "postedDate": "2026-06-29",
+      "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/job/38494",
+      "tags": [
+        "research",
+        "programme"
+      ],
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNDP. Location: Teheran, Iran, Islamic Republic of. Title signal: Programme Research and Partnership Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
       "id": "UNESCO-1331682557",
       "title": "INTERNSHIP: All Sectors/Bureaus",
       "organization": "UNESCO",
@@ -21779,6 +21937,262 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Organization, attention to detail, Excel, and documentation skills.",
         "Interest in operations, finance, HR, compliance, administration, or procurement.",
         "Ability to work carefully with procedures and records."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670008",
+      "title": "Durable Solutions Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Programme & Project",
+      "location": "Rome, Italy",
+      "continent": "Europe",
+      "deadline": "2026-12-21",
+      "postedDate": "2026-12-08",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Rome-Italy/Durable-Solutions-Intern_JR2670008-1",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UNHCR. Location: Rome, Italy. Title signal: Durable Solutions Intern.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670103",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Asosa, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Asosa-Ethiopia/Partnerships-and-Innovations-Intern_JR2670103",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Asosa, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670111",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Addis Ababa, Ethiopia",
+      "continent": "Africa",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Addis-Ababa-Ethiopia/Partnerships-and-Innovations-Intern_JR2670111",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Addis Ababa, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670112",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Addis Ababa, Ethiopia",
+      "continent": "Africa",
+      "deadline": "2026-12-20",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Addis-Ababa-Ethiopia/Partnerships-and-Innovations-Intern_JR2670112",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Addis Ababa, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670114",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Addis Ababa, Ethiopia",
+      "continent": "Africa",
+      "deadline": "2026-12-20",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Addis-Ababa-Ethiopia/Partnerships-and-Innovations-Intern_JR2670114",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Addis Ababa, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670116",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Semera, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Semera-Ethiopia/Partnerships-and-Innovations-Intern_JR2670116",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Semera, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670117",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Semera, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Semera-Ethiopia/Partnerships-and-Innovations-Intern_JR2670117",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Semera, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670118",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Jijiga, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Jijiga-Ethiopia/Partnerships-and-Innovations-Intern_JR2670118",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Jijiga, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670119",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Melkadida, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Melkadida-Ethiopia/Partnerships-and-Innovations-Intern_JR2670119",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Melkadida, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670120",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Gondar, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-19",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Gondar-Ethiopia/Partnerships-and-Innovations-Intern_JR2670120",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Gondar, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "UNHCR-JR2670121",
+      "title": "Partnerships and Innovations Intern",
+      "organization": "UNHCR",
+      "source": "UNHCR",
+      "category": "Partnerships",
+      "location": "Gondar, Ethiopia",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-20",
+      "postedDate": "2026-12-07",
+      "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Gondar-Ethiopia/Partnerships-and-Innovations-Intern_JR2670121",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNHCR. Location: Gondar, Ethiopia. Title signal: Partnerships and Innovations Intern.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
       ]
     },
     {
@@ -25128,7 +25542,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Economics & Development",
       "location": "Vienna, Austria",
       "continent": "Europe",
-      "deadline": "2026-12-29",
+      "deadline": "2027-01-04",
       "postedDate": "2026-06-29",
       "url": "https://careers.unido.org/job/Vienna-Finance-Expert/1379233855/",
       "tags": [
@@ -25155,7 +25569,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "Cairo, Egypt",
       "continent": "Africa",
-      "deadline": "2026-12-25",
+      "deadline": "2027-01-04",
       "postedDate": "2026-06-29",
       "url": "https://careers.unido.org/job/Cairo-National-Communication-Consultant/1379716955/",
       "tags": [
@@ -26251,6 +26665,33 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong research, writing, and stakeholder-analysis skills.",
         "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
         "Ability to synthesize information for senior audiences."
+      ]
+    },
+    {
+      "id": "WFP-JR129055",
+      "title": "Stagiare - Appui à l'unité UNHAS",
+      "organization": "WFP",
+      "source": "WFP",
+      "category": "Programme & Project",
+      "location": "Antananarivo, Madagascar, The Democratic",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-18",
+      "postedDate": "2026-12-07",
+      "url": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings/jobs?workerSubType=59387fe40123101e856f1834e09b0002",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: WFP. Location: Antananarivo, Madagascar, The Democratic. Title signal: Stagiare - Appui à l'unité UNHAS.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues.",
+        "Confirm internship eligibility on the official vacancy page."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
       ]
     }
   ]
