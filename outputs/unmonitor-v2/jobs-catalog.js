@@ -14062,8 +14062,8 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "GENEVA",
       "continent": "Europe",
-      "deadline": "2026-11-02",
-      "postedDate": "2026-10-20",
+      "deadline": "2026-12-22",
+      "postedDate": "2026-12-16",
       "url": "https://careers.un.org/jobSearchDescription/286681?language=en",
       "tags": [
         "communications",
@@ -19027,6 +19027,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "289779",
+      "title": "International Trade and Productive Development Policy Analysis Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Economics & Development",
+      "location": "MEXICO CITY",
+      "continent": "North America",
+      "deadline": "2026-12-29",
+      "postedDate": "2026-12-15",
+      "url": "https://careers.un.org/jobSearchDescription/289779?language=en",
+      "tags": [
+        "policy"
+      ],
+      "summary": "Policy and development role focused on research, analysis, briefing material, and evidence for economic or sustainable-development work. Source: UN Careers. Location: MEXICO CITY. Title signal: International Trade and Productive Development Policy Analysis Intern.",
+      "responsibilities": [
+        "Support policy research, background notes, and evidence synthesis.",
+        "Analyze programme, economic, budget, or development information for team outputs.",
+        "Prepare short written products such as briefs, talking points, tables, and presentations."
+      ],
+      "requirements": [
+        "Background in economics, public policy, development, social sciences, or a related field.",
+        "Strong research, writing, Excel, and analytical skills.",
+        "Interest in UN development priorities and sustainable development issues."
+      ]
+    },
+    {
       "id": "289829",
       "title": "Intern Programme Management",
       "organization": "UN Careers",
@@ -19113,7 +19139,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Communications & Advocacy",
       "location": "NEW YORK",
       "continent": "North America",
-      "deadline": "2026-12-17",
+      "deadline": "2026-12-20",
       "postedDate": "2026-12-11",
       "url": "https://careers.un.org/jobSearchDescription/289956?language=en",
       "tags": [
@@ -19156,6 +19182,30 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Organization, attention to detail, Excel, and documentation skills.",
         "Interest in operations, finance, HR, compliance, administration, or procurement.",
         "Ability to work carefully with procedures and records."
+      ]
+    },
+    {
+      "id": "289971",
+      "title": "Partnerships and Financing for Development",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Partnerships",
+      "location": "SAN SALVADOR",
+      "continent": "North America",
+      "deadline": "2027-01-10",
+      "postedDate": "2026-12-15",
+      "url": "https://careers.un.org/jobSearchDescription/289971?language=en",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UN Careers. Location: SAN SALVADOR. Title signal: Partnerships and Financing for Development.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation.",
+        "Confirm internship eligibility on the official vacancy page."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
       ]
     },
     {
@@ -19287,6 +19337,33 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Organization, attention to detail, Excel, and documentation skills.",
         "Interest in operations, finance, HR, compliance, administration, or procurement.",
         "Ability to work carefully with procedures and records."
+      ]
+    },
+    {
+      "id": "290175",
+      "title": "Intern - Public Information, UNIC Jakarta",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Communications & Advocacy",
+      "location": "JAKARTA",
+      "continent": "Asia",
+      "deadline": "2026-12-30",
+      "postedDate": "2026-12-16",
+      "url": "https://careers.un.org/jobSearchDescription/290175?language=en",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: JAKARTA. Title signal: Intern - Public Information, UNIC Jakarta.",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
       ]
     },
     {
@@ -19541,6 +19618,85 @@ window.UN_MONITOR_JOB_CATALOG = {
         "advocacy"
       ],
       "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: TIRANA. Title signal: Intern - Public Information: Communications & Social Media (National).",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
+      "id": "290378",
+      "title": "Management and Administration Intern",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Admin, Finance & HR",
+      "location": "GENEVA",
+      "continent": "Europe",
+      "deadline": "2026-12-30",
+      "postedDate": "2026-12-16",
+      "url": "https://careers.un.org/jobSearchDescription/290378?language=en",
+      "tags": [
+        "finance"
+      ],
+      "summary": "Operations role supporting administration, finance, HR, risk, compliance, audit, procurement, or office workflows. Source: UN Careers. Location: GENEVA. Title signal: Management and Administration Intern.",
+      "responsibilities": [
+        "Support documentation, tracking, and daily operational workflows.",
+        "Assist with finance, HR, administration, risk, compliance, audit, or procurement tasks.",
+        "Prepare records, tables, notes, and process follow-up material."
+      ],
+      "requirements": [
+        "Organization, attention to detail, Excel, and documentation skills.",
+        "Interest in operations, finance, HR, compliance, administration, or procurement.",
+        "Ability to work carefully with procedures and records."
+      ]
+    },
+    {
+      "id": "290396",
+      "title": "Internship - Human Resources",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Admin, Finance & HR",
+      "location": "BONN",
+      "continent": "Remote / Global",
+      "deadline": "2026-12-21",
+      "postedDate": "2026-12-14",
+      "url": "https://careers.un.org/jobSearchDescription/290396?language=en",
+      "tags": [
+        "finance"
+      ],
+      "summary": "Operations role supporting administration, finance, HR, risk, compliance, audit, procurement, or office workflows. Source: UN Careers. Location: BONN. Title signal: Internship - Human Resources.",
+      "responsibilities": [
+        "Support documentation, tracking, and daily operational workflows.",
+        "Assist with finance, HR, administration, risk, compliance, audit, or procurement tasks.",
+        "Prepare records, tables, notes, and process follow-up material."
+      ],
+      "requirements": [
+        "Organization, attention to detail, Excel, and documentation skills.",
+        "Interest in operations, finance, HR, compliance, administration, or procurement.",
+        "Ability to work carefully with procedures and records."
+      ]
+    },
+    {
+      "id": "290541",
+      "title": "INTERN - PUBLIC INFORMATION",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Communications & Advocacy",
+      "location": "NEW YORK",
+      "continent": "North America",
+      "deadline": "2026-12-30",
+      "postedDate": "2026-12-16",
+      "url": "https://careers.un.org/jobSearchDescription/290541?language=en",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: NEW YORK. Title signal: INTERN - PUBLIC INFORMATION.",
       "responsibilities": [
         "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
         "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
@@ -22952,8 +23108,8 @@ window.UN_MONITOR_JOB_CATALOG = {
       "category": "Humanitarian & Protection",
       "location": "Geneva, Switzerland",
       "continent": "Europe",
-      "deadline": "2026-12-22",
-      "postedDate": "2026-12-15",
+      "deadline": "2026-12-29",
+      "postedDate": "2026-12-16",
       "url": "https://unhcr.wd3.myworkdayjobs.com/External/job/Geneva-Switzerland/Protection-Information-Intern_JR2669903",
       "summary": "Humanitarian, migration, protection, health, nutrition, education, or social-policy role supporting vulnerable populations. Source: UNHCR. Location: Geneva, Switzerland. Title signal: Protection Information Intern.",
       "responsibilities": [
@@ -27984,6 +28140,32 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong organization, writing, coordination, and research skills.",
         "Interest in project/programme management and UN operational workflows.",
         "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "WFP-JR129313",
+      "title": "Internship - Data Analyst/Scientist, Food Security Assessment and Targeting team in Rome, Italy",
+      "organization": "WFP",
+      "source": "WFP",
+      "category": "Data & Analytics",
+      "location": "Rome, Italy",
+      "continent": "Europe",
+      "deadline": "2027-01-03",
+      "postedDate": "2026-12-16",
+      "url": "https://wd3.myworkdaysite.com/en-US/recruiting/wfp/job_openings/jobs?workerSubType=59387fe40123101e856f1834e09b0002",
+      "tags": [
+        "data"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: WFP. Location: Rome, Italy. Title signal: Internship - Data Analyst/Scientist, Food Security Assessment and Targeting team in Rome, Italy.",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
       ]
     }
   ]
