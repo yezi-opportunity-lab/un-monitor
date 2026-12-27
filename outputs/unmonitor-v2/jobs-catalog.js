@@ -17878,6 +17878,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "288940",
+      "title": "Intern, Special Procedures",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "GENEVA",
+      "continent": "Europe",
+      "deadline": "2027-12-30",
+      "postedDate": "2026-12-27",
+      "url": "https://careers.un.org/jobSearchDescription/288940?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: GENEVA. Title signal: Intern, Special Procedures.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
       "id": "288943",
       "title": "Intern",
       "organization": "UN Careers",
@@ -21174,7 +21200,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Geneva, Switzerland",
       "continent": "Europe",
       "deadline": "2027-01-08",
-      "postedDate": "2026-11-28",
+      "postedDate": "2026-12-27",
       "url": "https://jobs.itu.int/job/Geneva-Unpaid-Internship-AI-and-Smart-Sustainable-Cities-Communications-intern/1362095155/",
       "tags": [
         "communications",
