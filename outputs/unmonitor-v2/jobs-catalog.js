@@ -13144,6 +13144,58 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "286304",
+      "title": "Programme Management Intern: Supporting the implementation of the non- staff capacities of the Countering Terrorist Use of Weapons Programme in the UNOCT Office in Madrid",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "MADRID",
+      "continent": "Remote / Global",
+      "deadline": "2027-01-03",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/286304?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: MADRID. Title signal: Programme Management Intern: Supporting the implementation of the non- staff capacities of the Countering Terrorist Use of Weapons Programme in the UNOCT Office in Madrid.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "286306",
+      "title": "Programme Management Intern: Supporting the implementation of the non- staff capacities of the Countering Terrorist Use of Weapons Programme in the UNOCT Office in Madrid",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Programme & Project",
+      "location": "MADRID",
+      "continent": "Remote / Global",
+      "deadline": "2027-01-03",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/286306?language=en",
+      "tags": [
+        "programme"
+      ],
+      "summary": "Programme support role involving coordination, documentation, reporting, stakeholder follow-up, and implementation support. Source: UN Careers. Location: MADRID. Title signal: Programme Management Intern: Supporting the implementation of the non- staff capacities of the Countering Terrorist Use of Weapons Programme in the UNOCT Office in Madrid.",
+      "responsibilities": [
+        "Track activities, deliverables, meetings, and programme documentation.",
+        "Support reporting, coordination, note-taking, research, and knowledge management.",
+        "Assist teams with day-to-day implementation and follow-up with partners or colleagues."
+      ],
+      "requirements": [
+        "Strong organization, writing, coordination, and research skills.",
+        "Interest in project/programme management and UN operational workflows.",
+        "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
       "id": "286311",
       "title": "INTERN - PUBLIC INFORMATION",
       "organization": "UN Careers",
@@ -19784,6 +19836,33 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "290135",
+      "title": "INTERN - PUBLIC INFORMATION",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Communications & Advocacy",
+      "location": "NEW YORK",
+      "continent": "North America",
+      "deadline": "2027-01-03",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/290135?language=en",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: NEW YORK. Title signal: INTERN - PUBLIC INFORMATION.",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
       "id": "290175",
       "title": "Intern - Public Information, UNIC Jakarta",
       "organization": "UN Careers",
@@ -20413,6 +20492,33 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "290412",
+      "title": "Civil Affairs Intern: Research, drafting, data collection and Innovation and analysis",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Data & Analytics",
+      "location": "NEW YORK",
+      "continent": "North America",
+      "deadline": "2027-01-10",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/290412?language=en",
+      "tags": [
+        "data",
+        "research"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: UN Careers. Location: NEW YORK. Title signal: Civil Affairs Intern: Research, drafting, data collection and Innovation and analysis.",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
+      ]
+    },
+    {
       "id": "290416",
       "title": "Intern, Legal Affairs (Vienna-based)",
       "organization": "UN Careers",
@@ -20672,6 +20778,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "290784",
+      "title": "Intern - Legal Affairs",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Legal & Human Rights",
+      "location": "PRISTINA",
+      "continent": "Europe",
+      "deadline": "2027-01-10",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/290784?language=en",
+      "tags": [
+        "legal"
+      ],
+      "summary": "Legal, governance, or human-rights role focused on research, analysis, documentation, and support to legal/policy teams. Source: UN Careers. Location: PRISTINA. Title signal: Intern - Legal Affairs.",
+      "responsibilities": [
+        "Conduct legal, governance, or human-rights desk research.",
+        "Summarize documents, cases, policies, or country developments.",
+        "Support reports, briefings, meeting preparation, or documentation workflows."
+      ],
+      "requirements": [
+        "Background in law, international relations, human rights, governance, or related field.",
+        "Strong legal/policy research and concise writing skills.",
+        "Attention to detail and ability to handle sensitive material."
+      ]
+    },
+    {
       "id": "290790",
       "title": "Intern Political Affairs",
       "organization": "UN Careers",
@@ -20774,6 +20906,32 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong writing, editing, storytelling, and communication skills.",
         "Experience or interest in social media, campaigns, multimedia, or public information.",
         "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
+      "id": "290808",
+      "title": "Intern RCO Peru - Economic Affairs, Sustainable Development, Data Management and M&E",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Data & Analytics",
+      "location": "LIMA",
+      "continent": "Remote / Global",
+      "deadline": "2027-01-11",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/290808?language=en",
+      "tags": [
+        "data"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: UN Careers. Location: LIMA. Title signal: Intern RCO Peru - Economic Affairs, Sustainable Development, Data Management and M&E.",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
       ]
     },
     {
@@ -20906,6 +21064,32 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "290886",
+      "title": "INTERN - STATISTICS DIVISION and SOCIAL DEVELOPMENT DIVISION - Citizen Data and Disability Inclusive Statistics",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Data & Analytics",
+      "location": "BANGKOK",
+      "continent": "Asia",
+      "deadline": "2027-02-11",
+      "postedDate": "2026-12-29",
+      "url": "https://careers.un.org/jobSearchDescription/290886?language=en",
+      "tags": [
+        "data"
+      ],
+      "summary": "Data-oriented internship involving information management, monitoring, dashboards, statistics, or analytical support. Source: UN Careers. Location: BANGKOK. Title signal: INTERN - STATISTICS DIVISION and SOCIAL DEVELOPMENT DIVISION - Citizen Data and Disability Inclusive Statistics.",
+      "responsibilities": [
+        "Clean, organize, and analyze datasets or monitoring information.",
+        "Support dashboards, indicators, visualizations, reports, or information-management products.",
+        "Document data workflows and help teams use evidence for decision-making."
+      ],
+      "requirements": [
+        "Experience with Excel and ideally Python, SQL, R, Power BI, Tableau, GIS, or similar tools.",
+        "Comfort with data cleaning, structured analysis, and documentation.",
+        "Ability to translate data into clear written or visual outputs."
+      ]
+    },
+    {
       "id": "290939",
       "title": "Economic and Policy Intern",
       "organization": "UN Careers",
@@ -20958,6 +21142,33 @@ window.UN_MONITOR_JOB_CATALOG = {
       ]
     },
     {
+      "id": "290950",
+      "title": "Intern - Communications and Multimedia",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Communications & Advocacy",
+      "location": "ISLAMABAD, CAIRO",
+      "continent": "Africa",
+      "deadline": "2027-01-11",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/290950?language=en",
+      "tags": [
+        "communications",
+        "advocacy"
+      ],
+      "summary": "Communications role focused on public information, campaigns, advocacy, media, storytelling, or digital content. Source: UN Careers. Location: ISLAMABAD, CAIRO. Title signal: Intern - Communications and Multimedia.",
+      "responsibilities": [
+        "Draft, edit, and package communication materials for web, social media, campaigns, or events.",
+        "Support advocacy research, media tracking, content planning, or stakeholder messaging.",
+        "Help translate programme evidence into accessible public-facing content."
+      ],
+      "requirements": [
+        "Strong writing, editing, storytelling, and communication skills.",
+        "Experience or interest in social media, campaigns, multimedia, or public information.",
+        "Ability to adapt messages for different audiences."
+      ]
+    },
+    {
       "id": "290996",
       "title": "Social Affairs Intern",
       "organization": "UN Careers",
@@ -20981,6 +21192,29 @@ window.UN_MONITOR_JOB_CATALOG = {
         "Strong organization, writing, coordination, and research skills.",
         "Interest in project/programme management and UN operational workflows.",
         "Ability to work across teams and keep clear records."
+      ]
+    },
+    {
+      "id": "291083",
+      "title": "Intern - Resource Mobilization and Donor Relations",
+      "organization": "UN Careers",
+      "source": "UN Careers",
+      "category": "Partnerships",
+      "location": "NAIROBI",
+      "continent": "Africa",
+      "deadline": "2027-01-11",
+      "postedDate": "2026-12-28",
+      "url": "https://careers.un.org/jobSearchDescription/291083?language=en",
+      "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UN Careers. Location: NAIROBI. Title signal: Intern - Resource Mobilization and Donor Relations.",
+      "responsibilities": [
+        "Support donor/stakeholder mapping and external-relations tracking.",
+        "Prepare briefing notes, partner profiles, presentations, or visibility material.",
+        "Assist with resource-mobilization and partnership documentation."
+      ],
+      "requirements": [
+        "Strong research, writing, and stakeholder-analysis skills.",
+        "Interest in partnerships, fundraising, external relations, or private-sector engagement.",
+        "Ability to synthesize information for senior audiences."
       ]
     },
     {
@@ -23864,7 +24098,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-29",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Office-of-the-Director-General/1348534057/",
       "tags": [
         "programme"
@@ -23890,7 +24124,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-29",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Priority-Africa-and-External-Relations/1348535957/",
       "summary": "Partnerships or external-relations role supporting donor engagement, stakeholder mapping, fundraising, or resource mobilization. Source: UNESCO. Location: Multiple, Multiple. Title signal: INTERNSHIP: Priority Africa and External Relations.",
       "responsibilities": [
@@ -23913,7 +24147,7 @@ window.UN_MONITOR_JOB_CATALOG = {
       "location": "Multiple, Multiple",
       "continent": "Remote / Global",
       "deadline": "2026-12-31",
-      "postedDate": "2026-11-30",
+      "postedDate": "2026-12-29",
       "url": "https://careers.unesco.org/job/Multiple-INTERNSHIP-Sciences/1348537457/",
       "tags": [
         "programme"
